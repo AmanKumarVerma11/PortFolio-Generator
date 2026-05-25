@@ -57,7 +57,7 @@ const Form = ({ FormData, onChange }) => {
             <FormGroup
               key={fd}
               Label={Desc[fd][1]}
-              Type={Desc[fd][1]}
+              Type={Desc[fd][0]}
               Id={fd}
               Desc={Desc[fd][2]}
               Value={FormData[fd]}

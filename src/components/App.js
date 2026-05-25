@@ -43,7 +43,7 @@ class App extends Component {
   };
   toggleHeader = () => {
     this.setState({
-      Light: !this.state.Light
+      Dark: !this.state.Dark
     });
   };
   handleChange = (e) => {
@@ -72,7 +72,7 @@ class App extends Component {
 
   render() {
     return (
-      <div className={"App " + (this.state.Light ? "dark" : "light")}>
+      <div className={"App " + (this.state.Dark ? "dark" : "light")}>
         <Header dark className="Header">
           <span>Portfolio Generator</span>
           <button id="toggleDark"
@@ -80,7 +80,7 @@ class App extends Component {
             onClick={this.toggleHeader}
           >
             <i
-              className={"fa fa-" + (this.state.Light ? "moon" : "sun") + "-o"}
+              className={"fa fa-" + (this.state.Dark ? "sun" : "moon") + "-o"}
             ></i>
           </button>
         </Header>
